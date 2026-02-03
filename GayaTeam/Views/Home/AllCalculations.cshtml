@@ -1,0 +1,27 @@
+﻿@model IEnumerable<OperationExecution>
+
+<h2>All Calculations</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Operation</th>
+            <th>A</th>
+            <th>B</th>
+            <th>Result</th>
+            <th>Date</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var c in Model)
+        {
+            <tr>
+                <td>@c.Operation.DisplayName</td>
+                <td>@c.FieldA</td>
+                <td>@c.FieldB</td>
+                <td>@c.Result</td>
+                <td>@c.ExecutedAt</td>
+            </tr>
+        }
+    </tbody>
+</table>

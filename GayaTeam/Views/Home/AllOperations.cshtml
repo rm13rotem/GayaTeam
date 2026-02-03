@@ -1,0 +1,32 @@
+﻿@model IEnumerable<GayaTeam.Models.Operation>
+
+<h2>All Operations</h2>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Code</th>
+            <th>Name</th>
+            <th>Expression</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var op in Model)
+        {
+            <tr>
+                <td>@op.Code</td>
+                <td>@op.DisplayName</td>
+                <td>@op.Expression</td>
+                <td>
+                    <form asp-action="RemoveOperation" method="post">
+                        <input type="hidden" name="id" value="@op.Id" />
+                        <button type="submit">Delete</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<a asp-controller="Home" asp-action="Index">Back to Calculator</a>

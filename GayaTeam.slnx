@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GayaTeam/GayaTeam.csproj" />
+  <Project Path="GayaTeam.Test/GayaTeam.Test.csproj" />
+</Solution>

@@ -1,0 +1,10 @@
+﻿@model Operation
+
+<h2>Add Operation</h2>
+
+<form asp-action="AddOperation" method="post">
+    <input asp-for="Code" placeholder="Code" />
+    <input asp-for="DisplayName" placeholder="Display Name" />
+    <input asp-for="Expression" placeholder="Expression" />
+    <button type="submit">Save</button>
+</form>

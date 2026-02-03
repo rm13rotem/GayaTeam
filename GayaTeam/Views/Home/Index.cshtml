@@ -1,0 +1,39 @@
+﻿<form method="post">
+    <input type="text" name="FieldA" placeholder="Field A" />
+    <select name="SelectedOperationId">
+        @foreach (var op in Model.Operations)
+        {
+            <option value="@op.Id">@op.DisplayName</option>
+        }
+    </select>
+    <input type="text" name="FieldB" placeholder="Field B" />
+    <button type="submit">CALCULATE</button>
+</form>
+
+@if (Model.Result != null)
+{
+    <h3>Result: @Model.Result</h3>
+
+    <h4>Last 3 operations</h4>
+    <ul>
+        @foreach (var x in Model.LastThree)
+        {
+            <li>@x.FieldA , @x.FieldB → @x.Result</li>
+        }
+    </ul>
+
+    <p>Monthly count: @Model.MonthlyCount</p>
+}
+
+<a asp-controller="Home" asp-action="AllOperations">
+    View All Operations
+</a> |
+<a asp-controller="Home" asp-action="AllCalculations">
+    View All Calculations
+</a>
+<a asp-controller="Home" asp-action="AddOperation">
+    Add Operation
+</a>
+<a asp-controller="Home" asp-action="RemoveOperation">
+    Add Operation
+</a>
