@@ -1,0 +1,8 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/GayaTeam/bin/Debug/net8.0
+/.vs
+/GayaTeam/obj
+/GayaTeam/Properties
