@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GayaTeam.Test")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9bff0f28b8b85e1f263419f53aef3ea8cc80e115")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1f9a38d5a99f0b5a068b2588576c75d659cd49f1")]
 [assembly: System.Reflection.AssemblyProductAttribute("GayaTeam.Test")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GayaTeam.Test")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

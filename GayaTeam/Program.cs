@@ -3,6 +3,7 @@ using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using GayaTeam.Services.Interfaces;
 using GayaTeam.Services;
+using Microsoft.OpenApi.Models;
 
 namespace GayaTeam
 {
@@ -26,6 +27,10 @@ namespace GayaTeam
             builder.Services.AddControllersWithViews();
 
             builder.Services.AddScoped<IOperationExecutor, OperationExecutor>();
+            builder.Services.AddEndpointsApiExplorer();
+            builder.Services.AddSwaggerGen(c => {
+                c.SwaggerDoc("v1", new OpenApiInfo { Title = "GayaTeam API", Version = "v1" });
+            });
 
             var app = builder.Build();
 
@@ -63,6 +68,12 @@ namespace GayaTeam
                 }
             } // TODO - add SeedData for Identity as well. dbl check with chatgpt if needed 
 
+
+            app.UseSwagger();
+            app.UseSwaggerUI(c => {
+                c.SwaggerEndpoint("/swagger/v1/swagger.json", "GayaTeam API V1");
+                c.RoutePrefix = string.Empty;
+            });
 
             app.Run();
 

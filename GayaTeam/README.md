@@ -21,6 +21,7 @@ without requiring additional development for new operations.
 - Entity Framework Core
 - SQL Server
 - OpenID Connect Authentication
+- Swagger / OpenAPI
 
 ---
 
@@ -62,7 +63,11 @@ without requiring additional development for new operations.
 "7 + 3" results in "10"
 "Hello " + "World" results in "Hello World"
 
+## Swagger / OpenAPI Integration
 
+Added builder.Services.AddEndpointsApiExplorer() and builder.Services.AddSwaggerGen(...) to register Swagger/OpenAPI services.
+Added app.UseSwagger() and app.UseSwaggerUI(...) inside the development branch so the Swagger UI is available when running locally.
+Added using Microsoft.OpenApi.Models; for the OpenApiInfo type.
 ---
 
 ## Author

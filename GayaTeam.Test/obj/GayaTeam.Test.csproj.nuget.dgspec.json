@@ -153,9 +153,9 @@
               "target": "Package",
               "version": "[8.0.23, )"
             },
-            "Microsoft.EntityFrameworkCore.Tools": {
+            "Swashbuckle.AspNetCore": {
               "target": "Package",
-              "version": "[8.0.23, )"
+              "version": "[6.6.1, )"
             }
           },
           "imports": [
